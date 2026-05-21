@@ -22,7 +22,7 @@ if (process.env.TRUST_PROXY === 'true') {
 
 app.use(
   cors({
-    origin: true,
+    origin: allowedOrigins,
     credentials: true,
   })
 )
