@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const envBaseUrl = import.meta.env.VITE_API_BASE_URL
-const baseURL = envBaseUrl || (import.meta.env.DEV ? 'http://localhost:5001' : '')
+const baseURL = envBaseUrl || (import.meta.env.DEV ? 'https://blogapp-1-bzpf.onrender.com' : '')
 
 const api = axios.create({
   baseURL,
